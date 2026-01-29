@@ -23,3 +23,4 @@ A bold, modern blog listing UI built using pure HTML, CSS, and JavaScript.
 5. Save and deploy
 
 ## LIVE DEMO
+https://gargi-155.github.io/blog-listing-ui/
