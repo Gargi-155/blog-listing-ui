@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bold Blog Listing UI</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">BLOG<span>.</span></div>
+    <input
+      type="text"
+      id="searchInput"
+      class="search"
+      placeholder="Search blogs..."
+      aria-label="Search blogs"
+    />
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Stories that hit different.</h1>
+    <p>Tech, design, startups & AI — curated without the noise.</p>
+  </section>
+
+  <!-- FILTERS -->
+  <section class="filters">
+    <button class="filter-btn active" data-category="All">All</button>
+    <button class="filter-btn" data-category="Tech">Tech</button>
+    <button class="filter-btn" data-category="Design">Design</button>
+    <button class="filter-btn" data-category="AI">AI</button>
+    <button class="filter-btn" data-category="Startup">Startup</button>
+  </section>
+
+  <!-- BLOG LIST -->
+  <main class="container">
+    <div id="blogGrid" class="blog-grid"></div>
+    <p id="emptyState" class="empty-state">No blogs found 🚫</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
